@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Nordicvisa Pro — Contact Us</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+<header>
+  <div class="container nav">
+    <a href="index.html" class="brand"><div class="logo">N</div><h1>Nordicvisa Pro</h1></a>
+    <nav class="menu">
+      <a href="index.html">Home</a>
+      <a href="programs.html">Programs</a>
+      <a href="services.html">Services</a>
+      <a href="cost-per-country.html">Cost per Country</a>
+      <a href="visa-services.html">Visa Services</a>
+      <a href="contact-us.html">Contact Us</a>
+    </nav>
+    <button class="hamburger" id="hamburger">Menu</button>
+  </div>
+  <div class="drawer container" id="drawer">
+    <a href="index.html">Home</a>
+    <a href="programs.html">Programs</a>
+    <a href="services.html">Services</a>
+    <a href="cost-per-country.html">Cost per Country</a>
+    <a href="visa-services.html">Visa Services</a>
+    <a href="contact-us.html">Contact Us</a>
+  </div>
+</header>
+
+<main>
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <h1>Contact Us</h1>
+      <p>We’re here to help with admissions, visas, and settlement. Reach out today!</p>
+    </div>
+  </section>
+
+  <!-- Contact Info -->
+  <section class="section container">
+    <div class="grid cols-3">
+      <div class="card">
+        <h3><i class="fa-solid fa-location-dot"></i> Office Address</h3>
+        <p class="muted">6 Atatürk Avenue, G‑5/1<br/>Islamabad, Pakistan</p>
+      </div>
+      <div class="card">
+        <h3><i class="fa-solid fa-phone"></i> Phone & Email</h3>
+        <p class="muted">Phone: +92 301 4918821<br/>Email: nordicvisapro@gmail.com<br/>WhatsApp: +92 301 4918821</p>
+      </div>
+      <div class="card">
+        <h3><i class="fa-solid fa-clock"></i> Office Hours</h3>
+        <p class="muted">Monday – Saturday: 09:00 AM – 06:00 PM<br/>Closed Sunday</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Form -->
+  <section class="section container">
+    <h2>Send us a message</h2>
+    <form class="contact-form">
+      <div class="grid cols-2">
+        <div>
+          <label for="name">Full Name</label>
+          <input id="name" type="text" placeholder="Your full name" required />
+        </div>
+        <div>
+          <label for="email">Email</label>
+          <input id="email" type="email" placeholder="you@example.com" required />
+        </div>
+        <div>
+          <label for="whatsapp">WhatsApp Number</label>
+          <input id="whatsapp" type="tel" placeholder="+92 XXX XXXXXXX" required />
+        </div>
+        <div>
+          <label for="program">Program</label>
+          <select id="program">
+            <option>Bachelor</option>
+            <option>Master</option>
+            <option>PhD</option>
+          </select>
+        </div>
+      </div>
+      <div>
+        <label for="country">Preferred Country</label>
+        <select id="country">
+          <option>Sweden</option>
+          <option>Denmark</option>
+          <option>Norway</option>
+          <option>Finland</option>
+          <option>Iceland</option>
+          <option>Germany</option>
+          <option>Netherlands</option>
+          <option>Italy</option>
+          <option>Luxembourg</option>
+          <option>Hungary</option>
+        </select>
+      </div>
+      <div>
+        <label for="cv">Upload CV</label>
+        <input id="cv" type="file" accept=".pdf,.doc,.docx" />
+      </div>
+      <div>
+        <label for="message">Message</label>
+        <textarea id="message" rows="5" placeholder="Tell us about your profile and goals"></textarea>
+      </div>
+      <button class="btn" type="submit"><i class="fa-solid fa-paper-plane"></i> Submit</button>
+    </form>
+  </section>
+</main>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="container">
+    <div class="grid cols-3">
+      <div><strong>Nordicvisa Pro</strong><p class="muted">Reach out for admissions, visa, and settlement support.</p></div>
+      <div><strong>Office</strong><p class="muted">6 Atatürk Avenue, G‑5/1, Islamabad<br/>+92 301 4918821<br/>Mon–Sat: 09:00–18:00</p></div>
+      <div><strong>Connect with us</strong>
+        <p>
+          <a href="https://www.instagram.com/yourusername" target="_blank" class="social"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://www.facebook.com/yourusername" target="_blank" class="social"><i class="fa-brands fa-facebook"></i></a>
+          <a href="https://www.tiktok.com/@nordicvisa" target="_blank" class="social"><i class="fa-brands fa-tiktok"></i></a>
+        </p>
+      </div>
+    </div>
+    <p class="muted" style="margin-top:12px">© Nordicvisa Pro</p>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
